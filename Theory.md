@@ -16,6 +16,7 @@
 	- predecessor - as value
 	- successor - as value
 2. modifiers:
+- their parameter is a pointer
 	- insert
 	- delete 
 

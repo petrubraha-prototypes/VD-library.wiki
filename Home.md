@@ -54,6 +54,7 @@ types of errors		easy 	hard 	fatal
 - the only tasks dependent of the type of object are reordering(sorting) and printing. 
 
 ~ sorting problem: it's essential for the compiler and user to understand a complex type object in terms of another one. for exemple which one is greater. solution: to help the compiler "understand" i shaped data structures (that support the sort operation) to incorporate a custom function. if it is not set by the user, then by default takes the functionality of a comparison operator. this encourages the user to train the program with the correct execution process and to implement for its type the comparison operators.
+
 ~ printing problem: i made the arbitrary decision to use the "<<" operator for printing. the solution for a compound type is to implement the same operator
 
 - it's necessary to add components that increase the difficulty of these problems, and not arbitrary ones (e. g. adding an iterator, wouldn't change how an object would behave in our situations, so coding it is a waste of time).
@@ -68,7 +69,6 @@ types of errors		easy 	hard 	fatal
 
 2. there will be a test-based header file for each data structure. we will test the following list of objectives:
 * as i mentioned already: each objective for (primitives, convoluted)
-	- there is a test for all constructors
 	- there is a test for each specific method
 	- there is a test for all query operations
 	- there is a test for all constant methods

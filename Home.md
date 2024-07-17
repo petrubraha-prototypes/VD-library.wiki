@@ -52,6 +52,7 @@ types of errors		easy 	hard 	fatal
 	- sorting
 
 - the only tasks dependent of the type of object are reordering(sorting) and printing. 
+
 ~ sorting problem: it's essential for the compiler and user to understand a complex type object in terms of another one. for exemple which one is greater. solution: to help the compiler "understand" i shaped data structures (that support the sort operation) to incorporate a custom function. if it is not set by the user, then by default takes the functionality of a comparison operator. this encourages the user to train the program with the correct execution process and to implement for its type the comparison operators.
 ~ printing problem: i made the arbitrary decision to use the "<<" operator for printing. the solution for a compound type is to implement the same operator
 

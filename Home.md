@@ -36,7 +36,7 @@ types of errors		easy 	hard 	fatal
 * the occurrence of any other exception, not defined here, is a mistake
 ```
 
-## II. What to test:
+## II. What and how to test:
 
 1. it's indispensable to take into account the templatized system. our general design accepts any **well defined type**. thus testing arrangements of primitives has to be accompanied by verifying the same properties with special and complex types. for simplicity sake, in this project, only one complex type is used in this reasoning.
 
@@ -76,6 +76,24 @@ types of errors		easy 	hard 	fatal
  	* we will not consider tests for iterators and auxiliar utility:
  	 	- they support all the tested methods anyway; their correct output implies the correct execution of iterators and auxiliary 
  	 	- they are private data members
+
+3. how to test:
+- the test functions should be:
+ 	- very fast 
+ 	- independent
+ 	- repeatable
+	- portable
+ 	- informative (a failure provides as much information about the problem as possible)
+- the rules:
+ 	- no more than 10 linies per test
+ 	- test driven development 
+
+ 4. test hierarchy:
+- only one test program and only one namespace
+- playlists == nr_data_structures
+- classes == 2 * nr_data_structures
+
+- Asserts Tests Test suites Test program
 
 ## III. File format: 
 

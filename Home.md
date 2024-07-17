@@ -36,7 +36,7 @@ types of errors		easy 	hard 	fatal
 * the occurrence of any other exception, not defined here, is a mistake
 ```
 
-## II. What to test?
+## II. What to test:
 
 1. it's indispensable to take into account the templatized system. our general design accepts any **well defined type**. thus testing arrangements of primitives has to be accompanied by verifying the same properties with special and complex types. for simplicity sake, in this project, only one complex type is used in this reasoning.
 

@@ -40,7 +40,7 @@
 - trivial_tree is the most general tree that can be build; it can be considered a playground for a developer. the arity is variable, it might be complete or not
 	- binary tree only if no arity is written in the constructor
 
-## II. minute-questions:
+## II. Minute-questions:
 
 0. open-close principle was the hardest to achieve
 
@@ -72,7 +72,7 @@
 0. for each - the order of execution of the operators: "!=", "*", "++".
 1. add clear method lists
 
-## III. TO DO:
+## III. To do:
 1. add comparing method to all the data structures
 2. add predecessor, successor, minimum, maximum methods to all the data structures + other supported queries
 3. build avl, minheap, rbt, trivial_tree

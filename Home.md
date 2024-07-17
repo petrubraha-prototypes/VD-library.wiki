@@ -72,6 +72,9 @@ types of errors		easy 	hard 	fatal
 	- there is a test for all constant methods
 	- there is a test for all friend functions
 	- there is a test for correct error prompts (assuming the only types of errors that can exist are those created by us)
+ 	* we will not consider tests for iterators and auxiliar utility:
+ 	 	- they support all the tested methods anyway; their correct output implies the correct execution of iterators and auxiliary 
+ 	 	- they are private data members
 
 ## III. File format: 
 

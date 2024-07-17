@@ -68,6 +68,7 @@
 7. protected - private members
 8. including files problem
 9. iterator documentation
+0. forget about the initialisation test. using the fixture it is not relevant
 
 0. for each - the order of execution of the operators: "!=", "*", "++".
 

@@ -65,15 +65,13 @@
 - template class == number<int>
 
 6. default constructor problem
-
-8. protected - private members
-9. including files problem
+7. protected - private members
+8. including files problem
 
 0. for each - the order of execution of the operators: "!=", "*", "++".
-1. add clear method lists
 
 ## III. To do:
-1. add comparing method to all the data structures
+1. add comparing method, clear method, to all the data structures
 2. add predecessor, successor, minimum, maximum methods to all the data structures + other supported queries
 3. build avl, minheap, rbt, trivial_tree
 - decide how we'll we use GFLW == int main() 

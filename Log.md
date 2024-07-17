@@ -1,7 +1,7 @@
 ## I. The initial ideas:
 
 0. [source of my idea](https://www.cs.usfca.edu/~galles/visualization/)
-- my plan is different - i want to visualise a data structure after calling one of its methods. basically just print the output in an intuitive way, but not the process itself.
+- my plan is different - i want to visualise a data structure after calling one of its methods. basically, it prints the output in an intuitive way, but not the process itself.
 
 1. the initial implementation of the heap data structure:
 - as_array: bool = false;
@@ -67,18 +67,15 @@
 6. default constructor problem
 7. protected - private members
 8. including files problem
+9. iterator documentation
 
 0. for each - the order of execution of the operators: "!=", "*", "++".
 
 ## III. To do:
-1. add comparing method, clear method, to all the data structures
-2. add predecessor, successor, minimum, maximum methods to all the data structures + other supported queries
-3. build avl, minheap, rbt, trivial_tree
-- decide how we'll we use GFLW == int main() 
+1. add "compare", clear, predecessor, successor, minimum, maximum methods to all the data structures + other supported queries, testing
+2. decide how we'll we use GFLW == int main() 
 
-## IV. Cronological order:
-0. convoluted
-1. array_sorting
+## IV. to review:
 2. array
 3. linked_list
 4. adaptor

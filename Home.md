@@ -89,11 +89,8 @@ types of errors		easy 	hard 	fatal
  	- test driven development 
 
  4. test hierarchy:
-- only one test program and only one namespace
-- playlists == nr_data_structures
-- classes == 2 * nr_data_structures
-
-- Asserts Tests Test suites Test program
+- to keep it smooth, only the default test program and namespace will be present
+- a data structure -> test fixture
 
 ## III. File format: 
 

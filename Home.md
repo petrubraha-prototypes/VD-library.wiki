@@ -63,6 +63,7 @@ types of errors		easy 	hard 	fatal
 		- just one of each: normal type, a pointer and a reference - diverse but not agglomerate
 	- relational operators (<, <=, >, >=, !=, ==) - to solve the sorting problem
 	- operator << - to solve the printing problem
+	* NULL - constructor
 
 2. there will be a test-based header file for each data structure. we will test the following list of objectives:
 * as i mentioned already: each objective for (primitives, convoluted)

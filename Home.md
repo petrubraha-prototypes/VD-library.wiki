@@ -63,12 +63,13 @@ types of errors		easy 	hard 	fatal
 		- just one of each: normal type, a pointer and a reference - diverse but not agglomerate
 	- relational operators (<, <=, >, >=, !=, ==) - to solve the sorting problem
 	- operator << - to solve the printing problem
-	* NULL - constructor
+	* NULL-constructor - **will explain in a minute**
 
 2. there will be a test-based header file for each data structure. we will test the following list of objectives:
 * as i mentioned already: each objective for (primitives, convoluted)
 	- there is a test for all constructors
 	- there is a test for each specific method
+	- there is a test for all query operations
 	- there is a test for all constant methods
 	- there is a test for all friend functions
 	- there is a test for correct error prompts (assuming the only types of errors that can exist are those created by us)

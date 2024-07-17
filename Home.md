@@ -114,5 +114,5 @@ public:
 	- friend functions (e. g. operator <<)
 
 * comments:
-- implementation of class methods:
+- implementation of class methods
 ```

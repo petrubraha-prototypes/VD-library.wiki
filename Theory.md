@@ -6,7 +6,7 @@
 - I - interface-segregation - a derived class implements and uses all its base's methods 
 - D - dependency-inversion  - high-level modules should not depend on low level modules
 
-## II. operations of dynamic sets:
+## II. Operations of dynamic sets:
 
 1. queries:
 - return a pointer to required data or NULL if it does not exist
@@ -20,14 +20,13 @@
 	- insert
 	- delete 
 
-## III. make the structures interact:
+## III. Structures interaction:
 
 - if we are able to transform types into the data composition itself and back we solved the problem. the next question will be what would be the shape of the returned primitive? it must be primitive enough such that it can be converted back to a structure, but not the most primitive, such that we can lose functionality. think of a stack of queues of ints. to retrieve the data from the stack it is enough to return the top queue, and not an block of memory with ints. transforming this into code logic: for each structure there will be a transform method which will return a block of memory, a copy of the data contained by the data storage.
 
-
 ## IV. Analysis of quick-sort:
 
--1. how to choose pivot:
+1. how to choose pivot:
 	- first
 	- last
 	- random (best)

@@ -19,6 +19,20 @@
 - their parameter is a pointer
 	- insert
 	- delete 
+```
+		array	linked_list	stack	queue	maxheap	minheap trivial_tree	avl	red_black_tree	trie	graph	collection	map
+iterator	x	x
+comparef	x	x
+rotation	
+constructors 	x	x		x	x
+sort		x	x
+insert		x	x		x	x
+remove		x	x		x	x
+minimum		x	x
+maximum		x	x
+successor	x	x
+predecessor	x	x
+```
 
 ## III. Structures interaction:
 

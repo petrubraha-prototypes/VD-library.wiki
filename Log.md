@@ -76,8 +76,7 @@
 1. add "compare", clear, predecessor, successor, minimum, maximum methods to all the data structures + other supported queries, testing
 2. decide how we'll we use GFLW == int main() 
 
-## IV. to review:
-2. array
+## IV. To review:
 3. linked_list
 4. adaptor
 5. stack

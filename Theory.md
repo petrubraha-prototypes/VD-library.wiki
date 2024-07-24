@@ -20,14 +20,14 @@
 	- insert
 	- delete 
 ```
-		array	linked_list	stack	queue	maxheap	minheap trivial_tree	avl	red_black_tree	trie	graph	collection	map
+		array   linked_list   stack   queue   maxheap   minheap   trivial_tree   avl   red_black_tree   trie   graph   collection   map
 iterator	x	x
 comparef	x	x
 rotation	
-constructors 	x	x		x	x
+constructors 	x	x	     
 sort		x	x
-insert		x	x		x	x
-remove		x	x		x	x
+insert		x	x		
+remove		x	x		
 minimum		x	x
 maximum		x	x
 successor	x	x

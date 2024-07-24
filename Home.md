@@ -3,6 +3,7 @@
 - "*" == optional attribute 
 - "-" == imperative attribute
 - this work is intended to be used by a "client", called from now on "user". the content here is assumed to stay unchanged and to be viewed as an utility.
+- "this_is_the_name_of_a_file" and `this_is_the_name_of_a_method`
 
 ## I. Configuration:
 
@@ -55,7 +56,7 @@ public:
 - implementation of class methods
 ```
 
-## II. What and how to test:
+## II. Testing:
 
 1. it's indispensable to take into account the templatized system. our general design accepts any **well defined type**. thus testing arrangements of primitives has to be accompanied by verifying the same properties with special and complex types. for simplicity sake, in this project, only one complex type is used in this reasoning.
 
@@ -111,6 +112,29 @@ public:
  4. test hierarchy:
 - to keep it smooth, only the default test program and namespace will be present
 - a data structure -> test fixture
+
+5. actual approach of tests:
+- standard values for testing
+ 	- "trial_test_values.h" is composed of default lists and blocks of data
+ 	- those values will be used to initialize all data structures in testing
+ 	- having this standard improves in tracking each object to ease the debugging 
+        - the goal is to test the data structure's behavior and not the values themselves -> there is no inconvenience having the same values for each test suite
+        
+        - for simplicity: the maximum size for all my blocks of memory and lists should be small enough 
+                  - quick response time
+                  - easy debug
+        - types of values: negative, positive, neutral(e. g. NULL, 0), repeating, very large/small
+
+- fixtures 
+ 	- one for primitives and one for convoluted type
+ 	- the `SetUp` method is responsable of testing
+ 	 	- all constructors
+ 	 	- operator =
+ 	- `TearDown` evaluates destructors
+ 	- used only for modifier and specific methods
+- testing without fixtures 	
+ 	- constant methods will be tested at the same time with the specific ones
+- for convoluted tests we will test just the default utilities. 
 
 ## III. Errors:
 

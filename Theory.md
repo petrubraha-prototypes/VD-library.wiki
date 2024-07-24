@@ -21,13 +21,21 @@
 	- delete 
 ```
 		array   linked_list   stack   queue   maxheap   minheap   trivial_tree   avl   red_black_tree   trie   graph   collection   map
-iterator	x	x
 comparef	x	x
 rotation	
 constructors 	x	x	     
+
+begin
+end
+
+operator =
+clear
+
 sort		x	x
 insert		x	x		
 remove		x	x		
+
+search
 minimum		x	x
 maximum		x	x
 successor	x	x

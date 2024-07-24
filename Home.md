@@ -4,36 +4,55 @@
 - "-" == imperative attribute
 - this work is intended to be used by a "client", called from now on "user". the content here is assumed to stay unchanged and to be viewed as an utility.
 
-## I. Errors:
+## I. Configuration:
 
-1. classes:
-- easy (prints message) - used only in testing/by user
-- hard (prints message and throw -1) - queries of the structure
-- fatal(prints message and exit) - modifiers and constructors of the structure
+1. run the project: 
+- when it will be completely done, there will exist a compiled executable in the main directory. the user has to describe which data structure is interested in and how to manipulate it.
+- before any queries, the tests for the data structures will run and prove the correctness of the program.
+- for the visualisation it is necessary to impose a restriction for the amount of elements to be displayed. 
+- the user will choose at most ten values and until he decides to stop, he has the oportunity to use any methods available.
 
-2. which types of errors matches our needs?
-- potential inaccuracy of programmer's logic will be treated by the first class of faults. it's not their responsibility to treat an issue of the project; they exists only for the usage of this code.
-- even if queries are constant functions, they preserve a potential role for build compounded applications. in exceptional cases, they can't determine a solution and the program has to stop. allowing undefined behavior, more elaborated processes won't give the expected output. so, a "hard_error" takes care of this situation with well defined exceptions.
-- the job of a "fatal_error" is to kill the process. it is not optimal for the program to exit (data leakage), but there are some stages of a data structure when it interacts with outdoor types(std::initializer_list and blocks of memory). it has no control over the behavior of those types and can not manipulate how they are allocated/aligned. so, blindly will execute the modifiers, but will ask for some 
-information about itself (it has control over itself). in case of problems (unallocated memory, exceeded capacity), it exits. 
-- small reminder for the user: before an modifying operation, please check if the parameter is valid. a fatal error is a handler whenever this advice is discounted; should never be called!
+2. directories explained:
+- "packages" directory - Google Testing files
+- "visual data structure" directory
+	- "include" directory 
+		- GLFW headers
+		- general header ("bureaucracy.h")
+		- all the headers used in the implementation of the data structures (such as interfaces)
+	- "lib" directory - GLFW library and its dll
+	- "src" directory - just the data structures' headers
+	- "test" directory - a testing file for each data structure, "pch.cpp", and main file ("test.cpp")
+	- additional files - VS configuration files
+- additional information
+	- text files
+	- diagram of classes
 
-3. exemples:
-- hard error: linked_list<> numbers; /*empty list*/ std::cout << numbers.successor(1); 
-- fatal error: array<> numbers(1); numbers.insert(1); numbers.insert(1); // the second call generates a fatal handler
-
-4. list of defined exceptions:
+3. Data structure implementation header:
 ```
-types of errors		easy 	hard 	fatal
-1. unallocated space 		x	x
-2. no more memory		x	x
-3. empty			x	x
-4. empty - shift 		x	x
-5. wrong parameters		x	
-6. bad index 			x	
-7. bad node			x
-8. incompatible data    	x	x
-* the occurrence of any other exception, not defined here, is a mistake
+- pre-processing directives:
+	- pragma
+	- include
+	* define
+
+- class:
+private:
+	* typedefs
+	
+protected:
+	- data members
+	- iterator concept
+	* auxiliar utility (e. g. left_rotation, extra data members, comparing method)
+	
+public:
+	- constructors 
+	- iterator methods (e. g. begin, end)
+	- specific methods (e. g. insert, remove)
+	- query operations (e. g. minimum, maximum)
+	- constant methods (e. g. get, print)
+	- friend functions (e. g. operator <<)
+
+* comments:
+- implementation of class methods
 ```
 
 ## II. What and how to test:
@@ -93,47 +112,34 @@ types of errors		easy 	hard 	fatal
 - to keep it smooth, only the default test program and namespace will be present
 - a data structure -> test fixture
 
-## III. File format: 
+## III. Errors:
 
-1. directories explained:
-- "packages" directory - Google Testing files
-- "visual data structure" directory
-	- "include" directory 
-		- GLFW headers
-		- general header ("bureaucracy.h")
-		- all the headers used in the implementation of the data structures (such as interfaces)
-	- "lib" directory - GLFW library and its dll
-	- "src" directory - just the data structures' headers
-	- "test" directory - a testing file for each data structure, "pch.cpp", and main file ("test.cpp")
-	- additional files - VS configuration files
-- additional information
-	- text files
-	- diagram of classes
+1. classes:
+- easy (prints message) - used only in testing/by user
+- hard (prints message and throw -1) - queries of the structure
+- fatal(prints message and exit) - modifiers and constructors of the structure
 
-2. Data structure implementation header:
+2. which types of errors matches our needs?
+- potential inaccuracy of programmer's logic will be treated by the first class of faults. it's not their responsibility to treat an issue of the project; they exists only for the usage of this code.
+- even if queries are constant functions, they preserve a potential role for build compounded applications. in exceptional cases, they can't determine a solution and the program has to stop. allowing undefined behavior, more elaborated processes won't give the expected output. so, a "hard_error" takes care of this situation with well defined exceptions.
+- the job of a "fatal_error" is to kill the process. it is not optimal for the program to exit (data leakage), but there are some stages of a data structure when it interacts with outdoor types(std::initializer_list and blocks of memory). it has no control over the behavior of those types and can not manipulate how they are allocated/aligned. so, blindly will execute the modifiers, but will ask for some 
+information about itself (it has control over itself). in case of problems (unallocated memory, exceeded capacity), it exits. 
+- small reminder for the user: before an modifying operation, please check if the parameter is valid. a fatal error is a handler whenever this advice is discounted; should never be called!
+
+3. exemples:
+- hard error: linked_list<> numbers; /*empty list*/ std::cout << numbers.successor(1); 
+- fatal error: array<> numbers(1); numbers.insert(1); numbers.insert(1); // the second call generates a fatal handler
+
+4. list of defined exceptions:
 ```
-- pre-processing directives:
-	- pragma
-	- include
-	* define
-
-- class:
-private:
-	* typedefs
-	
-protected:
-	- data members
-	- iterator concept
-	* auxiliar utility (e. g. left_rotation, extra data members, comparing method)
-	
-public:
-	- constructors 
-	- iterator methods (e. g. begin, end)
-	- specific methods (e. g. insert, remove)
-	- query operations (e. g. minimum, maximum)
-	- constant methods (e. g. get, print)
-	- friend functions (e. g. operator <<)
-
-* comments:
-- implementation of class methods
+types of errors		easy 	hard 	fatal
+1. unallocated space 		x	x
+2. no more memory		x	x
+3. empty			x	x
+4. empty - shift 		x	x
+5. wrong parameters		x	
+6. bad index 			x	
+7. bad node			x
+8. incompatible data    	x	x
+* the occurrence of any other exception, not defined here, is a mistake
 ```
